@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EM Hub – Emergency Medicine Hub">
+  <title>EM Hub</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #222222;
+    }
+
+    main {
+      width: 100%;
+      max-width: 520px;
+      padding: 40px 24px;
+      text-align: center;
+    }
+
+    .logo {
+      display: block;
+      width: 210px;
+      max-width: 65%;
+      height: auto;
+      margin: 0 auto 42px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .button {
+      display: block;
+      padding: 19px 24px;
+      border-radius: 8px;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 600;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .button:hover {
+      opacity: 0.88;
+      transform: translateY(-2px);
+    }
+
+    .forum {
+      background: #cf2b16;
+    }
+
+    .wiki {
+      background: #292929;
+    }
+
+    @media (max-width: 480px) {
+      .logo {
+        width: 180px;
+        margin-bottom: 32px;
+      }
+
+      .button {
+        font-size: 17px;
+        padding: 17px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <img
+      src="emhub-logo.png"
+      alt="EM Hub logo"
+      class="logo"
+    >
+
+    <div class="buttons">
+      <a
+        class="button forum"
+        href="https://discourse.emhub.ch"
+      >
+        Forum de Discussion
+      </a>
+
+      <a
+        class="button wiki"
+        href="https://wiki.emhub.ch"
+      >
+        Wiki
+      </a>
+    </div>
+  </main>
+</body>
+</html>
